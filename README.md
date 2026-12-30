@@ -10,6 +10,8 @@ One DLL supports both Chinese and English. In-game warnings follow EFT's selecte
 
 **Download / 下载：** [FKeyLootTransfer-Bilingual-1.1.3.zip](dist/FKeyLootTransfer-Bilingual-1.1.3.zip)
 
+**Forge page / Forge 页面：** https://sp-mod.com/mod/3852/fkeyloottransfer
+
 ![F-Key Quick Transfer demo / 演示](media/preview.webp)
 
 *Animated demo — optimized WebP for fast loading. The original recording is [media/preview.gif](media/preview.gif). / 动图演示：为加快加载已转为 WebP，原始录屏为 [media/preview.gif](media/preview.gif)。*
